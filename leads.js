@@ -16,7 +16,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99668-9957",
     "why_potential": "63 avaliações nota 5.0 no Google, mas o link do site oficial está fora do ar.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a JAM Marcenaria Campo Grande tem avaliações muito boas no Google, mas quando tentei abrir o site da empresa ele apareceu fora do ar no navegador. Vocês já pensaram em colocar o site no ar com seus projetos e facilitar o contato de novos clientes?",
     "portfolio_hint": "Se pedir exemplos de estética/portfólio, citar o projeto Numea Arquitetura ou enviar https://shiftads.com.br"
   },
@@ -36,7 +36,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99286-8575",
     "why_potential": "51 avaliações nota 5.0 no Google sem nenhum site institucional para mostrar ambientes executados.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Chimenes Móveis Planejados tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio da marcenaria por lá. Vocês já pensaram em apresentar os ambientes planejados e passar ainda mais confiança para quem pesquisa na cidade?",
     "portfolio_hint": "Se pedir exemplos, citar o cuidado visual de projetos sob medida e enviar https://shiftads.com.br"
   },
@@ -56,7 +56,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99834-8159",
     "why_potential": "40 avaliações no Centro usando apenas Instagram, sem site próprio para captar buscas no Google.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Art Yrapuã Móveis tem avaliações muito boas no Google, mas notei que hoje vocês aparecem só no Instagram, sem um site próprio. Vocês já pensaram em valorizar os móveis e sofás sob medida e atrair mais clientes pelo Google?",
     "portfolio_hint": "Se pedir exemplos, mostrar como organizamos portfólio por ambiente em https://shiftads.com.br"
   },
@@ -76,7 +76,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99180-4962",
     "why_potential": "40 avaliações positivas no Google sem site próprio para gerar autoridade e orçamentos.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Mc Planejados tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio da marcenaria por lá. Vocês já pensaram em mostrar o portfólio de ambientes e gerar mais confiança antes do pedido de orçamento?",
     "portfolio_hint": "Se pedir exemplos, compartilhar referências visuais em https://shiftads.com.br"
   },
@@ -96,7 +96,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99155-4380",
     "why_potential": "38 avaliações no Google direcionando apenas para o Instagram.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Madelon Móveis Planejados tem avaliações muito boas no Google, mas notei que hoje a empresa aparece só no Instagram, sem um site próprio. Vocês já pensaram em destacar os projetos entregues e passar ainda mais credibilidade para novos clientes?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -116,7 +116,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 98169-3389",
     "why_potential": "37 avaliações nota 4.9 usando apenas Instagram, sem vitrine própria no Google.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Studio ELITE 67 Móveis Planejados tem avaliações muito boas no Google, mas notei que hoje vocês usam só o Instagram, sem um site próprio. Vocês já pensaram em apresentar o padrão dos projetos e facilitar o contato de clientes que buscam no Google?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -136,7 +136,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99276-8094",
     "why_potential": "36 avaliações nota 4.9 no Google sem site próprio cadastrado.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Rhavetti Móveis Planejados tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio da empresa por lá. Vocês já pensaram em reforçar a autoridade da marcenaria e mostrar os trabalhos realizados?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -156,7 +156,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 98149-8241",
     "why_potential": "Escritório no Jardim dos Estados com 32 avaliações nota 5.0 sem site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a LIMA Arquitetos tem avaliações muito boas no Google, mas notei que o escritório ainda não tem um site próprio por lá. Vocês já pensaram em apresentar o portfólio de projetos com uma estética à altura e atrair novos clientes?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
@@ -165,7 +165,7 @@ window.PROSPECTION_LEADS = [
     "score": "Hot",
     "niche": "Arquitetura e Planejados",
     "business": "CASTRO arquitetos",
-    "owner_or_contact": "Não identificado publicamente",
+    "owner_or_contact": "Rafael Castro",
     "category": "Escritório de Arquitetura",
     "area": "Cidade Jardim",
     "google_rating": "5.0",
@@ -175,9 +175,9 @@ window.PROSPECTION_LEADS = [
     "social_urls": "Não encontrado",
     "whatsapp_phone": "(67) 98442-9007",
     "why_potential": "29 avaliações nota 5.0, mas o site oficial exibe apenas uma imagem estática de 'Estamos em reforma'.",
-    "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
-    "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a CASTRO arquitetos tem avaliações muito boas no Google, mas quando abri o site do escritório apareceu apenas um aviso de que está em reforma. Vocês já pensaram em retomar o site no ar com os projetos e passar mais confiança para quem pesquisa?",
+    "etapa1_message": "Oi Rafael, tudo bem? Gostaria de tirar uma dúvida rápida com você.",
+    "etapa2_message": "Não precisa de Etapa 2: assim que Rafael responder, ir direto para a Etapa 3 chamando pelo nome.",
+    "etapa3_message": "Tudo ótimo também, Rafael! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a CASTRO arquitetos tem avaliações muito boas no Google, mas quando abri o site do escritório apareceu apenas um aviso de que está em reforma. Você já pensou em retomar o site no ar com os projetos e passar mais confiança para quem pesquisa?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
   {
@@ -195,9 +195,9 @@ window.PROSPECTION_LEADS = [
     "social_urls": "Não encontrado",
     "whatsapp_phone": "(67) 99311-0243",
     "why_potential": "28 avaliações nota 5.0 sem site próprio para apresentar o estilo e o portfólio da arquiteta.",
-    "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando direto com Bárbara ou com a equipe?",
-    "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Bárbara Briltes Arquitetura e Interiores tem avaliações muito boas no Google, mas notei que o escritório ainda aparece sem um site próprio no Google. Vocês já pensaram em valorizar o portfólio de interiores e transmitir ainda mais autoridade para novos clientes?",
+    "etapa1_message": "Oi Bárbara, tudo bem? Gostaria de tirar uma dúvida rápida com você.",
+    "etapa2_message": "Não precisa de Etapa 2: assim que Bárbara responder, ir direto para a Etapa 3 chamando pelo nome.",
+    "etapa3_message": "Tudo ótimo também, Bárbara! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Bárbara Briltes Arquitetura e Interiores tem avaliações muito boas no Google, mas notei que o escritório ainda aparece sem um site próprio no Google. Você já pensou em valorizar o portfólio de interiores e transmitir ainda mais autoridade para novos clientes?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
   {
@@ -216,7 +216,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99917-0417",
     "why_potential": "27 avaliações nota 5.0 no Centro sem site próprio para apresentar projetos.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Seba Arquitetura e Interiores tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio do escritório por lá. Vocês já pensaram em exibir os projetos com clareza e facilitar a chegada de novos clientes pelo Google?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
@@ -225,7 +225,7 @@ window.PROSPECTION_LEADS = [
     "score": "Hot",
     "niche": "Arquitetura e Planejados",
     "business": "Tróia móveis Planejados",
-    "owner_or_contact": "Não identificado publicamente",
+    "owner_or_contact": "Henrique",
     "category": "Móveis Planejados",
     "area": "Lagoa Dourada",
     "google_rating": "5.0",
@@ -235,9 +235,9 @@ window.PROSPECTION_LEADS = [
     "social_urls": "Não encontrado",
     "whatsapp_phone": "(67) 99178-7151",
     "why_potential": "27 avaliações nota 5.0 sem site próprio para mostrar fotos dos planejados.",
-    "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
-    "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Tróia móveis Planejados tem avaliações muito boas no Google, mas notei que a empresa ainda não tem um site próprio no Google. Vocês já pensaram em mostrar o acabamento dos móveis e passar mais segurança antes do orçamento?",
+    "etapa1_message": "Oi Henrique, tudo bem? Gostaria de tirar uma dúvida rápida com você.",
+    "etapa2_message": "Não precisa de Etapa 2: assim que Henrique responder, ir direto para a Etapa 3 chamando pelo nome.",
+    "etapa3_message": "Tudo ótimo também, Henrique! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Tróia móveis Planejados tem avaliações muito boas no Google, mas notei que a empresa ainda não tem um site próprio no Google. Você já pensou em mostrar o acabamento dos móveis e passar mais segurança antes do orçamento?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
   {
@@ -255,9 +255,9 @@ window.PROSPECTION_LEADS = [
     "social_urls": "Não encontrado",
     "whatsapp_phone": "(67) 99110-6952",
     "why_potential": "25 avaliações nota 5.0 sem site próprio.",
-    "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando direto com Sara ou com a equipe?",
-    "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Sara Domingues Arquitetura e Interiores tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio apresentando o trabalho do escritório. Vocês já pensaram em mostrar o portfólio e reforçar a autoridade para quem busca arquitetura na cidade?",
+    "etapa1_message": "Oi Sara, tudo bem? Gostaria de tirar uma dúvida rápida com você.",
+    "etapa2_message": "Não precisa de Etapa 2: assim que Sara responder, ir direto para a Etapa 3 chamando pelo nome.",
+    "etapa3_message": "Tudo ótimo também, Sara! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Sara Domingues Arquitetura e Interiores tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio apresentando o trabalho do escritório. Você já pensou em mostrar o portfólio e reforçar a autoridade para quem busca arquitetura na cidade?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
   {
@@ -276,7 +276,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 98145-0674",
     "why_potential": "23 avaliações no Google levando direto para o WhatsApp sem portfólio em site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a RHG Arquitetura tem avaliações muito boas no Google, mas notei que o perfil no Google leva direto para o WhatsApp, sem um site próprio apresentando os projetos. Vocês já pensaram em passar ainda mais confiança e profissionalismo antes do primeiro contato?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
@@ -296,7 +296,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99955-2432",
     "why_potential": "22 avaliações, mas o link do perfil aponta para um anúncio antigo de lista amarela cheio de propagandas.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a A CASA MODERNA MARCENARIA tem avaliações muito boas no Google, mas quando cliquei no link do site no Google ele abriu uma página antiga de lista comercial com propagandas. Vocês já pensaram em ter um site próprio da marcenaria para passar muito mais confiança para novos clientes?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -316,7 +316,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 98220-1190",
     "why_potential": "15 avaliações nota 4.9 usando apenas Instagram.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Larê Arquitetura e Interiores tem avaliações muito boas no Google, mas notei que hoje o escritório aparece só no Instagram, sem um site próprio. Vocês já pensaram em apresentar o portfólio com elegância e captar clientes que pesquisam no Google?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
@@ -336,7 +336,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99854-0806",
     "why_potential": "11 avaliações nota 4.9 com o site oficial exibindo erro de conexão de domínio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Inspiratto Ambientes Planejados tem avaliações muito boas no Google, mas quando tentei abrir o site da empresa apareceu uma página de erro e o site não carregou. Vocês já pensaram em colocar o site no ar novamente para não perder clientes que pesquisam no Google?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -355,9 +355,9 @@ window.PROSPECTION_LEADS = [
     "social_urls": "Não encontrado",
     "whatsapp_phone": "(67) 99113-3273",
     "why_potential": "10 avaliações nota 5.0 na Afonso Pena com site exibindo '404 - Página não encontrada'.",
-    "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando direto com Cristyan ou com a equipe?",
-    "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Arquiteto Cristyan Miranda tem avaliações muito boas no Google, mas quando tentei abrir o site do escritório apareceu uma mensagem de página não encontrada. Vocês já pensaram em colocar o portfólio no ar de novo para passar ainda mais autoridade na cidade?",
+    "etapa1_message": "Oi Cristyan, tudo bem? Gostaria de tirar uma dúvida rápida com você.",
+    "etapa2_message": "Não precisa de Etapa 2: assim que Cristyan responder, ir direto para a Etapa 3 chamando pelo nome.",
+    "etapa3_message": "Tudo ótimo também, Cristyan! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Arquiteto Cristyan Miranda tem avaliações muito boas no Google, mas quando tentei abrir o site do escritório apareceu uma mensagem de página não encontrada. Você já pensou em colocar o portfólio no ar de novo para passar ainda mais autoridade na cidade?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
   {
@@ -376,7 +376,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99202-3016",
     "why_potential": "9 avaliações nota 4.9 com site antigo, topo em branco na entrada e desalinhamento na tela.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a SÁ EARP Arquitetura tem avaliações muito boas no Google, mas quando abri o site do escritório notei que a área inicial está ficando em branco e com visual um pouco mais antigo. Vocês já pensaram em renovar a apresentação dos projetos para ficar à altura do trabalho do escritório?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
@@ -395,9 +395,9 @@ window.PROSPECTION_LEADS = [
     "social_urls": "https://www.instagram.com/arqpatriciabizarria/",
     "whatsapp_phone": "(67) 99189-5058",
     "why_potential": "11 avaliações nota 5.0 usando apenas Instagram no perfil do Google.",
-    "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando direto com Patrícia ou com a equipe?",
-    "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Patrícia Bizarria Arquitetura e Interiores tem avaliações muito boas no Google, mas notei que hoje o escritório usa só o Instagram, sem um site próprio. Vocês já pensaram em apresentar os projetos e facilitar o contato de clientes que pesquisam no Google?",
+    "etapa1_message": "Oi Patrícia, tudo bem? Gostaria de tirar uma dúvida rápida com você.",
+    "etapa2_message": "Não precisa de Etapa 2: assim que Patrícia responder, ir direto para a Etapa 3 chamando pelo nome.",
+    "etapa3_message": "Tudo ótimo também, Patrícia! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Patrícia Bizarria Arquitetura e Interiores tem avaliações muito boas no Google, mas notei que hoje o escritório usa só o Instagram, sem um site próprio. Você já pensou em apresentar os projetos e facilitar o contato de clientes que pesquisam no Google?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
   {
@@ -416,7 +416,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99284-8345",
     "why_potential": "9 avaliações nota 5.0 com site em endereço gratuito do Google Sites.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Achei muito legal o cuidado de vocês com as avaliações no Google, mas notei que o site ainda está em um endereço provisório. Vocês estão desenvolvendo algum projeto novo ou precisam de ajuda para ter um site próprio sob medida para o escritório?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
@@ -436,7 +436,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99920-4489",
     "why_potential": "17 avaliações nota 5.0 no Google sem nenhum site próprio institucional cadastrado.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a LimpAR Climatização tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio da empresa por lá. Vocês já pensaram em apresentar os serviços de climatização e facilitar a chegada de novos orçamentos pelo Google?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -455,9 +455,9 @@ window.PROSPECTION_LEADS = [
     "social_urls": "https://www.facebook.com/Valeriafernandesdesignerdeinteriores",
     "whatsapp_phone": "(67) 98197-2114",
     "why_potential": "12 avaliações nota 5.0 usando apenas página do Facebook, sem site próprio de portfólio.",
-    "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando direto com Valéria ou com a equipe?",
-    "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Valéria Fernandes Designer de Interiores tem avaliações muito boas no Google, mas notei que hoje o perfil aponta só para o Facebook, sem um site próprio apresentando os projetos. Vocês já pensaram em valorizar o portfólio de interiores e transmitir ainda mais confiança para novos clientes?",
+    "etapa1_message": "Oi Valéria, tudo bem? Gostaria de tirar uma dúvida rápida com você.",
+    "etapa2_message": "Não precisa de Etapa 2: assim que Valéria responder, ir direto para a Etapa 3 chamando pelo nome.",
+    "etapa3_message": "Tudo ótimo também, Valéria! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Valéria Fernandes Designer de Interiores tem avaliações muito boas no Google, mas notei que hoje o perfil aponta só para o Facebook, sem um site próprio apresentando os projetos. Você já pensou em valorizar o portfólio de interiores e transmitir ainda mais confiança para novos clientes?",
     "portfolio_hint": "Se pedir exemplos, citar o case Numea Arquitetura em https://shiftads.com.br"
   },
   {
@@ -476,7 +476,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99161-6053",
     "why_potential": "5 avaliações nota 5.0 atuando em energia solar e projetos elétricos industriais sem site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Prime Tec Engenharia tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio apresentando os projetos industriais e solares da empresa. Vocês já pensaram em passar ainda mais autoridade e credibilidade para empresas e clientes que pesquisam no Google?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -496,7 +496,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99230-0343",
     "why_potential": "63 avaliações nota 5.0, mas o site tem visual antigo, ícones quebrados aparecendo como quadrados e texto com erro.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a WB Contabilidade tem avaliações muito boas no Google, mas quando abri o site notei alguns ícones quebrados e um visual um pouco mais antigo. Vocês já pensaram em renovar o site para transmitir ainda mais organização e confiança para empresas clientes?",
     "portfolio_hint": "Se pedir exemplos, mostrar projetos B2B em https://shiftads.com.br"
   },
@@ -515,9 +515,9 @@ window.PROSPECTION_LEADS = [
     "social_urls": "Não encontrado",
     "whatsapp_phone": "(67) 99877-0812",
     "why_potential": "44 avaliações nota 5.0 com site abrindo como não seguro no navegador e botões difíceis de ler.",
-    "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
-    "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Liana Contabilidade tem avaliações muito boas no Google, mas quando abri o site do escritório apareceu um aviso de site não seguro no navegador. Vocês já pensaram em evitar esse alerta e passar ainda mais segurança para quem busca contabilidade?",
+    "etapa1_message": "Oi Liana, tudo bem? Gostaria de tirar uma dúvida rápida com você.",
+    "etapa2_message": "Não precisa de Etapa 2: assim que Liana responder, ir direto para a Etapa 3 chamando pelo nome.",
+    "etapa3_message": "Tudo ótimo também, Liana! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Liana Contabilidade tem avaliações muito boas no Google, mas quando abri o site do escritório apareceu um aviso de site não seguro no navegador. Você já pensou em evitar esse alerta e passar ainda mais segurança para quem busca contabilidade?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
   {
@@ -536,7 +536,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99653-0867",
     "why_potential": "31 avaliações nota 5.0 (foco em médicos e Simples Nacional), mas o Google aponta para link simples e o site abre com topo em branco.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Máxima Assessoria Contábil tem avaliações muito boas no Google, mas quando acessei pelo Google o link levou para uma página simples de botões e o site abriu com uma parte inicial em branco. Vocês já pensaram em apresentar os serviços contábeis com muito mais clareza para médicos e empresários?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -556,7 +556,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99228-4951",
     "why_potential": "4 avaliações nota 5.0 na Av. Fábio Zahran com site de 2021 lento e com desalinhamento horizontal.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Anfere Soluções em Engenharia Elétrica tem avaliações muito boas no Google, mas quando abri o site da empresa notei que ele demorou para carregar e está com um visual um pouco mais antigo. Vocês já pensaram em modernizar a apresentação dos serviços elétricos e passar mais confiança para novos clientes?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -576,7 +576,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99927-2432",
     "why_potential": "19 avaliações nota 5.0 sem site próprio cadastrado.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Ramos e Perdoncini Assessoria Contábil tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio da assessoria por lá. Vocês já pensaram em passar ainda mais autoridade e atrair empresas que pesquisam contabilidade no Google?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -596,7 +596,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99128-6792",
     "why_potential": "4 avaliações nota 5.0, mas o site abre como não seguro no navegador e carrega quase todo em branco.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Brestec Engenharia LTDA tem avaliações muito boas no Google, mas quando abri o site da empresa apareceu um aviso de site não seguro e a página abriu quase toda em branco. Vocês já pensaram em colocar o site funcionando com segurança e clareza para quem pesquisa engenharia?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -616,7 +616,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 98448-8890",
     "why_potential": "3 avaliações nota 5.0 com site abrindo inicialmente em tela preta dentro de um endereço provisório.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a HMRV Engenharia Elétrica tem avaliações muito boas no Google, mas quando abri o site da empresa notei que ele abre com a tela inicial escura antes de carregar e ainda usa uma estrutura provisória. Vocês já pensaram em ter um site próprio rápido e confiável para apresentar os projetos de elétrica e prevenção?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -636,7 +636,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99307-0188",
     "why_potential": "Mais de 1.000 avaliações nota 5.0 usando endereço gratuito provisório do Google Sites.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Achei muito legal o cuidado de vocês com mais de mil avaliações no Google, mas notei que o site ainda está em um endereço provisório. Vocês estão desenvolvendo algum projeto novo ou precisam de ajuda para ter um site próprio à altura dessa reputação na cidade?",
     "portfolio_hint": "Se pedir exemplos, citar o padrão do projeto Zoka Roll em https://shiftads.com.br"
   },
@@ -656,7 +656,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99694-0831",
     "why_potential": "335 avaliações nota 5.0 usando apenas Instagram, sem site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Master Clima Ar Condicionado tem avaliações muito boas no Google, mas notei que hoje vocês aparecem só no Instagram, sem um site próprio. Vocês já pensaram em captar ainda mais pedidos de orçamento pelo Google e reforçar a autoridade da empresa?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -676,7 +676,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99118-2121",
     "why_potential": "69 avaliações nota 5.0 com endereço provisório que não carrega mais (fora do ar).",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Real Clima Ar Condicionado tem avaliações muito boas no Google, mas quando tentei abrir o site da empresa ele apareceu fora do ar e em um endereço provisório. Vocês já pensaram em colocar um site oficial no ar para não perder clientes que pesquisam na região?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -696,7 +696,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99286-0225",
     "why_potential": "52 avaliações na Av. Ceará usando apenas página de diretório externo em vez de site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Universo Toldos, Cortinas e Persianas tem avaliações muito boas no Google, mas notei que o perfil no Google leva para uma página simples de guia comercial, sem um site próprio da loja. Vocês já pensaram em mostrar as linhas de toldos e persianas em um site próprio para gerar mais confiança?",
     "portfolio_hint": "Se pedir exemplos, citar o case Zoka Roll em https://shiftads.com.br"
   },
@@ -716,7 +716,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99676-7776",
     "why_potential": "48 avaliações com site antigo (2015), imagens quebradas e alerta de site não seguro.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a EAF Esquadrias tem avaliações muito boas no Google, mas quando abri o site da empresa apareceu um aviso de site não seguro e algumas imagens antigas sem carregar. Vocês já pensaram em atualizar o site para apresentar as esquadrias com visual moderno e passar mais segurança?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -736,7 +736,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99958-6767",
     "why_potential": "41 avaliações nota 5.0, mas o endereço do site redireciona direto para o Instagram.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Projetando Engenharia tem avaliações muito boas no Google, mas notei que quando clica no site pelo Google ele abre direto o Instagram, sem um site próprio apresentando os serviços. Vocês já pensaram em ter um site completo para fortalecer a autoridade da engenharia com novos clientes?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -756,7 +756,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99929-3410",
     "why_potential": "37 avaliações usando página simples e provisória do Google Sites.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Quadrat Esquadrias (PVC e Alumínio) tem avaliações muito boas no Google, mas notei que o site da Quadrat ainda está em um endereço provisório e bem simples. Vocês já pensaram em apresentar as portas de ACM e esquadrias de PVC com muito mais valor para obras de alto padrão?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -775,9 +775,9 @@ window.PROSPECTION_LEADS = [
     "social_urls": "Não encontrado",
     "whatsapp_phone": "(67) 99176-4937",
     "why_potential": "27 avaliações com site em endereço gratuito provisório quase sem conteúdo.",
-    "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
-    "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a VILSON VIDROS E ESQUADRIAS tem avaliações muito boas no Google, mas notei que o site está em um endereço provisório e quase sem informações sobre os serviços. Vocês já pensaram em montar um site claro para mostrar os trabalhos e gerar mais orçamentos no WhatsApp?",
+    "etapa1_message": "Oi Vilson, tudo bem? Gostaria de tirar uma dúvida rápida com você.",
+    "etapa2_message": "Não precisa de Etapa 2: assim que Vilson responder, ir direto para a Etapa 3 chamando pelo nome.",
+    "etapa3_message": "Tudo ótimo também, Vilson! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a VILSON VIDROS E ESQUADRIAS tem avaliações muito boas no Google, mas notei que o site está em um endereço provisório e quase sem informações sobre os serviços. Você já pensou em montar um site claro para mostrar os trabalhos e gerar mais orçamentos no WhatsApp?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
   {
@@ -796,7 +796,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99143-0191",
     "why_potential": "22 avaliações usando apenas Instagram.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Prime Vidros e Alumínio tem avaliações muito boas no Google, mas notei que hoje vocês usam só o Instagram, sem um site próprio. Vocês já pensaram em passar mais autoridade para clientes e arquitetos que pesquisam no Google?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -816,7 +816,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 98111-0493",
     "why_potential": "14 avaliações no Monte Castelo sem site próprio cadastrado.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Ímpar Engenharia e Construções tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio da construtora por lá. Vocês já pensaram em apresentar as obras e passar mais segurança para quem procura engenharia na cidade?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -836,7 +836,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 98117-2908",
     "why_potential": "Empresa focada em esquadrias de alto padrão na Costa e Silva sem site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a ISOAL Esquadrias de Alto Padrão tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio apresentando a linha de alto padrão de vocês. Vocês já pensaram em reforçar a imagem da empresa e atrair clientes e arquitetos pelo Google?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -856,7 +856,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99226-4193",
     "why_potential": "8 avaliações nota 5.0 sem site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Esquadrias 67 tem avaliações muito boas no Google, mas notei que a empresa ainda não tem um site próprio no Google. Vocês já pensaram em mostrar os projetos executados e facilitar a chegada de novos orçamentos?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -876,7 +876,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99944-7633",
     "why_potential": "8 avaliações nota 5.0 usando apenas Instagram.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Alpensa Esquadrias de Alumínio tem avaliações muito boas no Google, mas notei que hoje vocês aparecem só no Instagram, sem um site próprio. Vocês já pensaram em ganhar mais presença nas buscas do Google e apresentar os produtos com clareza?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -896,7 +896,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99647-6787",
     "why_potential": "7 avaliações nota 5.0 sem site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Esquadriart tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio da empresa por lá. Vocês já pensaram em passar mais confiança para quem busca esquadrias na cidade?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -916,7 +916,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99918-1182",
     "why_potential": "6 avaliações nota 5.0 com site em modelo simples gratuito e título sem ajuste.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Achei muito legal as avaliações de vocês no Google, mas notei que o site ainda está com uma estrutura bem simples de modelo pronto. Vocês estão desenvolvendo algum projeto novo ou precisam de ajuda para deixar o site mais profissional para gerar mais autoridade na área de engenharia?",
     "portfolio_hint": "Se pedir exemplos, compartilhar https://shiftads.com.br"
   },
@@ -936,7 +936,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 98451-1624",
     "why_potential": "417 avaliações nota 5.0 na Afonso Pena com site lento e layout mais antigo.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Blue Energy - Energia solar e Tecnologia tem avaliações muito boas no Google, mas quando abri o site da empresa notei que ele demorou bastante para carregar e está com um visual um pouco mais antigo. Vocês já pensaram em deixar o site mais rápido e moderno para converter mais clientes que pesquisam energia solar?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -956,7 +956,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99973-9331",
     "why_potential": "175 avaliações na Av. Ceará com site lento e visual mais antigo.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Techsol Energia Solar tem avaliações muito boas no Google, mas quando abri o site da empresa notei que ele demorou para carregar e está com um visual um pouco mais antigo. Vocês já pensaram em modernizar a apresentação dos projetos para passar ainda mais confiança?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -976,7 +976,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99617-8510",
     "why_potential": "52 avaliações nota 4.9 no Carandá Bosque usando Instagram e página provisória do Google Sites.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a LC SOLAR - Soluções em Energia tem avaliações muito boas no Google, mas notei que hoje vocês aparecem só no Instagram e em uma página provisória, sem um site próprio oficial. Vocês já pensaram em fortalecer a autoridade da empresa para clientes residenciais e rurais?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -996,7 +996,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99285-0945",
     "why_potential": "28 avaliações no Google sem site próprio cadastrado.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Energia Solar: Solar MS tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio da empresa por lá. Vocês já pensaram em apresentar os projetos e facilitar o pedido de orçamento pelo WhatsApp?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -1016,7 +1016,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99156-0340",
     "why_potential": "13 avaliações nota 5.0 sem site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a DH ENERGIA tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio apresentando os serviços de engenharia. Vocês já pensaram em passar ainda mais autoridade e confiança para novos clientes?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -1036,7 +1036,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99251-8421",
     "why_potential": "11 avaliações nota 5.0, mas o link cadastrado no Google está dando página não encontrada (404).",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Mult Energia Solar tem avaliações muito boas no Google, mas quando cliquei no link do perfil no Google apareceu uma página de erro dizendo que não foi encontrada. Vocês já pensaram em ter um site próprio no ar para não perder contatos que vêm do Google?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -1056,7 +1056,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99817-0839",
     "why_potential": "10 avaliações atendendo setor agroindustrial sem site próprio institucional.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Deletro Ltda (Elétrica Agroindustrial) tem avaliações muito boas no Google, mas notei que ainda não aparece um site próprio apresentando as soluções agroindustriais da empresa. Vocês já pensaram em transmitir ainda mais credibilidade para empresas e produtores que pesquisam no Google?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -1076,7 +1076,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99813-2021",
     "why_potential": "10 avaliações nota 5.0 levando direto para o WhatsApp sem site próprio.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a Bueno Eletricidade e Energia Solar tem avaliações muito boas no Google, mas notei que o perfil leva direto para o WhatsApp sem um site próprio explicando os serviços. Vocês já pensaram em passar ainda mais segurança para quem pesquisa energia solar e projetos elétricos?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   },
@@ -1096,7 +1096,7 @@ window.PROSPECTION_LEADS = [
     "whatsapp_phone": "(67) 99681-1069",
     "why_potential": "7 avaliações nota 4.9 no Centro com site abrindo com toda a parte inicial em branco.",
     "etapa1_message": "Olá, tudo bem? Gostaria de tirar uma dúvida rápida.",
-    "etapa2_message": "Obrigado pelo retorno! Por acaso estou falando com o responsável ou com a equipe de atendimento?",
+    "etapa2_message": "Obrigado pelo retorno! Com quem eu falo por aí, para eu saber se já consigo tratar com você mesmo?",
     "etapa3_message": "Obrigado pelo retorno! Meu nome é Elton, sou de Campo Grande e trabalho com construção de sites. Vi que a SEGEEL ENGENHARIA tem avaliações muito boas no Google, mas quando abri o site da empresa notei que a parte inicial está abrindo toda em branco. Vocês já pensaram em corrigir e renovar a apresentação para passar mais confiança para novos clientes?",
     "portfolio_hint": "Se pedir exemplos, citar o case Lume Norte em https://shiftads.com.br"
   }
