@@ -377,13 +377,16 @@ tbody th {
   flex-wrap: wrap;
 }
 
-@container (width < 760px) {
+@media (max-width: 780px) {
   .table-wrapper {
     max-block-size: none;
     overflow: visible;
     border: 0;
     background: transparent;
   }
+}
+
+@container (width < 760px) {
 
   table,
   thead,
@@ -454,6 +457,7 @@ dialog {
   background-color: var(--bg-surface);
   color: var(--text-primary);
   box-shadow: 0 20px 50px rgba(15, 23, 42, 0.18);
+  overflow: hidden;
 }
 
 dialog::backdrop {
