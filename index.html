@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prospecção Campo Grande | Painel de 55 Leads</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <h1 class="brand-title">Prospecção Campo Grande</h1>
+        <p class="brand-subtitle">55 contatos potenciais auditados com roteiro de resposta pessoal no WhatsApp</p>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="exportCsvBtn" class="btn-secondary">Exportar progresso (CSV)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="summary-strip" aria-label="Resumo da base">
+      <div class="summary-item">
+        <span class="summary-label">Total de leads</span>
+        <strong class="summary-value" id="statTotal">55</strong>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">Prioridade Hot</span>
+        <strong class="summary-value" id="statHot">0</strong>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">Em contato / responderam</span>
+        <strong class="summary-value" id="statActive">0</strong>
+      </div>
+      <div class="summary-item">
+        <span class="summary-label">Reuniões marcadas</span>
+        <strong class="summary-value" id="statMeetings">0</strong>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Filtros de busca">
+      <div class="control-field control-search">
+        <label for="searchInput">Buscar empresa, bairro ou telefone</label>
+        <input type="search" id="searchInput" placeholder="Ex.: arquitetura, Jardim dos Estados, 99668..." autocomplete="off">
+      </div>
+      <div class="control-field">
+        <label for="nicheFilter">Nicho</label>
+        <select id="nicheFilter">
+          <option value="">Todos os nichos</option>
+        </select>
+      </div>
+      <div class="control-field">
+        <label for="siteStatusFilter">Situação do site</label>
+        <select id="siteStatusFilter">
+          <option value="">Todas as situações</option>
+        </select>
+      </div>
+      <div class="control-field">
+        <label for="scoreFilter">Prioridade</label>
+        <select id="scoreFilter">
+          <option value="">Todas</option>
+          <option value="Hot">Hot</option>
+          <option value="Warm">Warm</option>
+        </select>
+      </div>
+      <div class="control-field">
+        <label for="progressFilter">Meu status</label>
+        <select id="progressFilter">
+          <option value="">Todos</option>
+          <option value="Novo">Novo</option>
+          <option value="Etapa 1 enviada">Etapa 1 enviada</option>
+          <option value="Respondeu">Respondeu</option>
+          <option value="Reunião marcada">Reunião marcada</option>
+          <option value="Descartado">Descartado</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="results-meta">
+      <span id="visibleCount">Exibindo 55 de 55 leads</span>
+      <button type="button" id="resetFiltersBtn" class="btn-link" hidden>Limpar filtros</button>
+    </div>
+
+    <div tabindex="0" role="region" aria-labelledby="leads-table-caption" class="table-wrapper">
+      <table id="leadsTable">
+        <caption id="leads-table-caption" class="sr-only">Relação de 55 contatos potenciais em Campo Grande com nota no Google, diagnóstico do site e roteiro de abordagem</caption>
+        <thead>
+          <tr>
+            <th>Empresa</th>
+            <th>Nicho</th>
+            <th>Google</th>
+            <th>Situação do site</th>
+            <th>Por que é potencial</th>
+            <th>WhatsApp</th>
+            <th>Meu status</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="leadsTableBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <dialog id="leadDialog" closedby="any" aria-labelledby="dialogTitle">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <h2 id="dialogTitle">Detalhes do lead</h2>
+          <p class="dialog-subtitle" id="dialogSubtitle"></p>
+        </div>
+        <button type="button" id="closeDialogBtn" class="btn-icon" aria-label="Fechar janela">Fechar</button>
+      </div>
+
+      <div class="dialog-body">
+        <section class="dossier-grid" aria-label="Dados e diagnóstico">
+          <div class="dossier-block">
+            <h3>Diagnóstico comercial</h3>
+            <dl class="meta-list" id="dialogMetaList"></dl>
+          </div>
+          <div class="dossier-block">
+            <h3>Meu acompanhamento</h3>
+            <div class="tracker-controls">
+              <label for="dialogStatusSelect">Status da conversa</label>
+              <select id="dialogStatusSelect">
+                <option value="Novo">Novo</option>
+                <option value="Etapa 1 enviada">Etapa 1 enviada</option>
+                <option value="Respondeu">Respondeu</option>
+                <option value="Reunião marcada">Reunião marcada</option>
+                <option value="Descartado">Descartado</option>
+              </select>
+              <label for="dialogNotesInput">Anotações pessoais</label>
+              <textarea id="dialogNotesInput" rows="3" placeholder="Ex.: Respondeu pedindo portfólio, retornar quinta de manhã..."></textarea>
+            </div>
+            <div class="whatsapp-cta-row">
+              <a id="dialogWhatsappLink" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">Abrir no WhatsApp</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="scripts-section" aria-label="O que falar no WhatsApp">
+          <h3>Roteiro de mensagens (clique para copiar)</h3>
+          <div class="script-list" id="dialogScriptsList"></div>
+        </section>
+
+        <section class="scripts-section" aria-label="Respostas rápidas caso responda depois">
+          <h3>Respostas rápidas para quando você responder pessoalmente</h3>
+          <div class="script-list" id="dialogObjectionsList"></div>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden>Texto copiado</div>
+
+  <script src="leads.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
